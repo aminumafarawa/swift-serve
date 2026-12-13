@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swift Serve - All Apps</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#f5f5f5;text-align:center}
+.top{background:#1565C0;color:#fff;padding:20px}
+.logo{background:#FFD700;color:#1565C0;width:80px;height:80px;border-radius:50%;margin:auto;line-height:80px;font-size:36px;font-weight:900}
+.box{background:#fff;margin:12px;border-radius:16px;padding:18px;text-align:left;line-height:1.7}
+.btn{display:block;background:#1565C0;color:#fff;padding:14px;margin:8px 0;border:none;border-radius:12px;font-weight:bold;width:100%;text-align:center;text-decoration:none}
+.btn2{background:#FFD700;color:#111}
+.langbtn{padding:15px 25px;border-radius:25px;border:2px solid #1565C0;font-weight:bold;font-size:16px;margin:5px}
+.footer{background:#1565C0;color:#fff;padding:20px;font-size:13px;line-height:1.8}
+#apps{display:none}
+</style>
+</head>
+<body>
+<div class="top"><div class="logo">SS</div><h1>SWIFT SERVE</h1><p id="subtitle">Choose Language First</p></div>
+<div class="box" id="langBox" style="text-align:center">
+<h2>Choose Language / Zabi Harshe</h2><br>
+<button class="langbtn" style="background:#1565C0;color:#fff" onclick="chooseLang('en')">English</button><br>
+<button class="langbtn" style="background:#fff;color:#1565C0" onclick="chooseLang('ha')">Hausa</button><br>
+<button class="langbtn" style="background:#fff;color:#1565C0" onclick="chooseLang('ar')">Arabic</button>
+<p style="margin-top:10px">Choose language first - Then Apps will show</p>
+</div>
+<div id="apps">
+<div class="box"><h2>Money & Website</h2>
+<a class="btn" href="#">1 - Swift Wave - Send Money</a>
+<a class="btn btn2" href="#">2 - Swift Website</a>
+<a class="btn" href="#">3 - Swift Hosting</a>
+<a class="btn btn2" href="#">4 - Swift Domain</a>
+</div>
+<div class="box"><h2>Dating - 18+ Only - Marriage</h2>
+<a class="btn" href="#">1 - Dating Africa - 18+</a>
+<a class="btn btn2" href="#">2 - Dating Asia - 18+</a>
+<a class="btn" href="#">3 - Dating Russia - 18+</a>
+<a class="btn btn2" href="#">4 - Dating Arabs - 18+ - Halal</a>
+<a class="btn" href="#">5 - Dating Chinese - 18+</a>
+<p><b>Terms:</b> 18+ Only. Marriage Only. No Nudity. No Bad Words. Privacy - Your data is private.</p>
+</div>
+<div class="box"><h2>AI Editors</h2>
+<a class="btn" href="#">1 - AI Image Editor - FREE</a>
+<a class="btn btn2" href="#">2 - AI Video Editor - FREE</a>
+</div>
+<button class="btn btn2" onclick="backLang()" style="max-width:300px;margin:auto">Change Language / Canza Harshe</button><br>
+</div>
+<div class="footer"><p>Opposite Emir's Palace, Talata Mafara, Zamfara State, Nigeria</p><p>WhatsApp: +234 816 201 8478</p><p>© 2026 Swift Serve</p></div>
+<script>
+function chooseLang(l){document.getElementById('langBox').style.display='none';document.getElementById('apps').style.display='block';if(l=='ha'){document.getElementById('subtitle').innerText='Duk Apps - Hausa';}if(l=='ar'){document.getElementById('subtitle').innerText='All Apps - Arabic';}if(l=='en'){document.getElementById('subtitle').innerText='All Apps - English';}}
+function backLang(){document.getElementById('langBox').style.display='block';document.getElementById('apps').style.display='none';}
+</script>
+</body>
+</html>
