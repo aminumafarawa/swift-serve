@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ha">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swift Wave - Tura Kudi</title>
+<style>
+body{font-family:Arial;background:#FFF8E1;margin:0;padding:20px;text-align:center}
+.box{background:white;max-width:450px;margin:auto;padding:25px;border-radius:20px;box-shadow:0 5px 20px #ddd}
+h1{color:#FFC107;font-size:32px} p{color:#555}
+input,select{width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border-radius:10px;font-size:16px;box-sizing:border-box}
+.btn{background:#25D366;color:white;border:none;padding:15px;width:100%;border-radius:10px;font-size:18px;font-weight:bold}
+.back{display:block;margin-top:15px;color:#333;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>🌊 Swift Wave</h1>
+<p>Tura Kudi Cikin Sauri - Najeriya zuwa Duniya</p>
+<label>Ka Tura Daga</label>
+<select><option>Nigeria - Naira</option><option>Ghana - Cedi</option><option>Cameroon - CFA</option></select>
+<label>Zuwa</label>
+<select><option>USA - Dollar</option><option>UK - Pound</option><option>Canada - Dollar</option><option>Nigeria - Naira</option></select>
+<input type="number" placeholder="Nawa kake son turawa? Misali: 50000">
+<input type="text" placeholder="Sunan Mai Karba">
+<input type="text" placeholder="Account Number / Wayar Mai Karba">
+<button class="btn" onclick="send()">Tura Ta WhatsApp 💬</button>
+<a class="back" href="index.html">⬅ Koma Gida</a>
+</div>
+<script>
+function send(){window.open("https://wa.me/2340000000000?text=Salam Swift Wave, ina son tura kudi","_blank")}
+</script>
+</body>
+</html>
